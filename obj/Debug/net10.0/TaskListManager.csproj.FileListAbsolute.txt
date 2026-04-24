@@ -1,0 +1,14 @@
+C:\Users\laksh\TaskListManager\bin\Debug\net10.0\TaskListManager.exe
+C:\Users\laksh\TaskListManager\bin\Debug\net10.0\TaskListManager.deps.json
+C:\Users\laksh\TaskListManager\bin\Debug\net10.0\TaskListManager.runtimeconfig.json
+C:\Users\laksh\TaskListManager\bin\Debug\net10.0\TaskListManager.dll
+C:\Users\laksh\TaskListManager\bin\Debug\net10.0\TaskListManager.pdb
+C:\Users\laksh\TaskListManager\obj\Debug\net10.0\TaskListManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\laksh\TaskListManager\obj\Debug\net10.0\TaskListManager.AssemblyInfoInputs.cache
+C:\Users\laksh\TaskListManager\obj\Debug\net10.0\TaskListManager.AssemblyInfo.cs
+C:\Users\laksh\TaskListManager\obj\Debug\net10.0\TaskListManager.csproj.CoreCompileInputs.cache
+C:\Users\laksh\TaskListManager\obj\Debug\net10.0\TaskListManager.dll
+C:\Users\laksh\TaskListManager\obj\Debug\net10.0\refint\TaskListManager.dll
+C:\Users\laksh\TaskListManager\obj\Debug\net10.0\TaskListManager.pdb
+C:\Users\laksh\TaskListManager\obj\Debug\net10.0\TaskListManager.genruntimeconfig.cache
+C:\Users\laksh\TaskListManager\obj\Debug\net10.0\ref\TaskListManager.dll
